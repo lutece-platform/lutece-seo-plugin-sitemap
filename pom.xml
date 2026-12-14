@@ -10,7 +10,7 @@
     <artifactId>plugin-sitemap</artifactId>
     <packaging>lutece-plugin</packaging>
     <name>Lutece sitemap plugin</name>
-    <version>2.0.1-beta-01</version>
+    <version>2.0.1-SNAPSHOT</version>
     <scm>
         <connection>scm:git:https://github.com/lutece-platform/lutece-seo-plugin-sitemap.git</connection>
         <developerConnection>scm:git:https://github.com/lutece-platform/lutece-seo-plugin-sitemap.git</developerConnection>
