@@ -34,7 +34,8 @@
 package fr.paris.lutece.plugins.sitemap.service;
 
 import fr.paris.lutece.portal.service.daemon.Daemon;
-import fr.paris.lutece.portal.service.util.AppLogService;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import fr.paris.lutece.portal.service.util.AppPathService;
 
 import org.apache.commons.io.FileUtils;
@@ -48,6 +49,7 @@ import java.io.IOException;
  */
 public class SiteMapDaemon extends Daemon
 {
+    private static final Logger LOGGER = LogManager.getLogger( );
     /**
      * {@inheritDoc }
      */
@@ -64,7 +66,7 @@ public class SiteMapDaemon extends Daemon
         }
         catch ( IOException e )
         {
-            AppLogService.error( "Error writing file : {}", e.getMessage(  ), e.getCause(  ) );
+            LOGGER.error( "The site map cannot be written in the file {}", strSiteMapFilePath, e );
             setLastRunLogs( "Site Map generation failed. Error : " + e.getMessage(  ) );
         }
     }
